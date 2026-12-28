@@ -35,6 +35,7 @@ Last synchronized: 2026-08-27.
 - `tdd`
 - `wave-mcp`
 - `web-access`
+- `writing-architect`
 
 Skills retired during the 2026-08-27 cleanup are preserved under
 `archive/2026-08-27/` and are not active Codex entrypoints.
