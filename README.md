@@ -17,6 +17,7 @@ Last synchronized: 2026-08-27.
 - `humanizer`
 - `humanizer-zh`
 - `ic-backend-cv`
+- `ic-paper-figure`
 - `improve-codebase-architecture`
 - `innovus-command-lookup`
 - `nature-citation`
