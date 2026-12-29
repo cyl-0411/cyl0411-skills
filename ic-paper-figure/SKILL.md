@@ -1,6 +1,6 @@
 ---
 name: ic-paper-figure
-description: "为中英文集成电路、芯片、加速器和硬件系统论文或技术报告规划、绘制、重构和审阅插图。适用于 Jin Wang 风格的 IC 论文配图、CICC/VLSI/JSSC 组图、芯片架构、数据通路、电路模式、访存映射、流水时序、测量与消融图及配套图注。Design and audit editable IC paper figures, chip block diagrams, datapaths, timing diagrams and measurement panels. Skip generic software diagrams, physical layout implementation and prose-only tasks."
+description: "为中英文集成电路、芯片、加速器和硬件系统论文或技术报告规划、绘制、重绘和审阅插图。适用于 Jin Wang 风格、CICC/VLSI/JSSC 组图、架构与数据通路、电路模式、访存映射、流水时序、实测与消融曲线、图源与图注核对。Design, redraw and audit editable IC paper figures, diagrams and measurement plots. Skip generic software diagrams, physical layout implementation and prose-only tasks."
 ---
 
 # IC 论文绘图
@@ -12,6 +12,7 @@ description: "为中英文集成电路、芯片、加速器和硬件系统论文
 1. 看用户的原稿、数据、代码或现有图。确定目标语言、版面尺寸、格式和需要解释的矛盾。若缺尺寸，可先按约 89 mm 单栏或 178 mm 跨双栏试排，说明假设。实际模板优先。
 2. 在内部写出“哪种输入或工况 → 哪个部件受限 → 改了哪一步 → 什么量可以核对”。没有实测就停在已知机制或推导，禁止填入猜测的百分比、精度、连线、带宽和周期。关键拓扑未知时只画已确认的层次，列出影响正确性的缺口。
 3. 按读者的问题选组合。需要参照 Jin Wang 等论文时，查[六篇原文的构图分析](references/figure-study.md)，按图号取用。需要动手绘制时读[布局与交付](references/layout.md)。不依赖本地论文文件或其他 skill。
+4. 重绘已有图、从图中读数、绘制实验结果或核对曲线与图注时，先读[重绘与数据核查](references/redraw.md)。保留原件，辨别数据来源，先校验关键读数再调整外观。不能把读图估值当成原始测量。
 
 | 读者要判断什么 | 优先画什么 | 必须能核对什么 |
 | --- | --- | --- |

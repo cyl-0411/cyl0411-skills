@@ -1,4 +1,4 @@
 interface:
   display_name: "科研写作架构师"
-  short_description: "规划中英文论文与技术报告的论证主线、证据取舍和段落顺序"
-  default_prompt: "用 $writing-architect 根据我的材料规划文章，说明每段回答什么问题、依据是什么，以及为什么要按这个顺序写。"
+  short_description: "构建中英文科研论文与报告的论证主线，整合学位成果，盲审并核查证据"
+  default_prompt: "用 $writing-architect 根据我的研究材料梳理论证主线，区分个人贡献与已有工作，并核对关键结论的依据。"
